@@ -1,0 +1,117 @@
+.career-container {
+  max-width: 1000px;
+}
+
+.career-container h2 {
+  color: #ff1493;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.message {
+  background: rgba(100, 200, 100, 0.2);
+  border: 2px solid #66BB6A;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  color: #66BB6A;
+  text-align: center;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.careers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.career-card {
+  background: rgba(15, 15, 25, 0.8);
+  border: 2px solid #ff1493;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.career-card:hover {
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+  transform: translateY(-5px);
+}
+
+.career-card h3 {
+  color: #ff1493;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.career-info {
+  background: rgba(255, 20, 147, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.career-info p {
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.career-info strong {
+  color: #ff1493;
+}
+
+.btn-job {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ff1493;
+  background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+  color: #0a0a0a;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-job:hover:not(:disabled) {
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.8);
+  transform: scale(1.05);
+}
+
+.btn-job:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.current-career {
+  background: rgba(15, 15, 25, 0.8);
+  border: 2px solid #ff1493;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+}
+
+.current-career h3 {
+  color: #ff1493;
+  margin-bottom: 10px;
+}
+
+.current-career p {
+  color: #fff;
+  font-size: 1.1rem;
+}

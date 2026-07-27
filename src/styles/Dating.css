@@ -1,0 +1,119 @@
+.dating-container {
+  max-width: 1000px;
+}
+
+.dating-container h2 {
+  color: #ff1493;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.message {
+  background: rgba(255, 105, 180, 0.2);
+  border: 2px solid #ff69b4;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  color: #ff69b4;
+  text-align: center;
+  animation: slideIn 0.3s ease;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.partner-card {
+  background: rgba(15, 15, 25, 0.8);
+  border: 2px solid #ff1493;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.partner-card:hover {
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.5);
+  transform: translateY(-5px);
+}
+
+.partner-avatar {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.partner-card h3 {
+  color: #ff1493;
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.hearts {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.heart {
+  font-size: 1.2rem;
+  opacity: 0.3;
+  transition: opacity 0.3s ease;
+}
+
+.heart.filled {
+  opacity: 1;
+}
+
+.btn-interact {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ff1493;
+  background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+  color: #0a0a0a;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-interact:hover {
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.8);
+  transform: scale(1.05);
+}
+
+.relationships-section {
+  background: rgba(15, 15, 25, 0.8);
+  border: 2px solid #ff1493;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.relationships-section h3 {
+  color: #ff1493;
+  margin-bottom: 15px;
+}
+
+.relationships-section ul {
+  list-style: none;
+}
+
+.relationships-section li {
+  padding: 10px;
+  color: #fff;
+  border-bottom: 1px solid #666;
+}
+
+.relationships-section p {
+  color: #aaa;
+}

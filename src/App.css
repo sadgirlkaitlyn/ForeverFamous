@@ -1,0 +1,9 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1a0033 0%, #330066 100%);
+  animation: backgroundGradient 10s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

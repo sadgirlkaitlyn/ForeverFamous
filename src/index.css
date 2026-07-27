@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Neon Glow Effects */
+@keyframes neonGlow {
+  0%, 100% {
+    text-shadow: 0 0 10px #ff1493, 0 0 20px #ff1493, 0 0 30px #ff1493, 0 0 40px #ff1493;
+  }
+  50% {
+    text-shadow: 0 0 15px #ff1493, 0 0 30px #ff1493, 0 0 45px #ff1493, 0 0 60px #ff1493;
+  }
+}
+
+@keyframes borderGlow {
+  0%, 100% {
+    border-color: #ff1493;
+    box-shadow: 0 0 10px rgba(255, 20, 147, 0.5), inset 0 0 10px rgba(255, 20, 147, 0.1);
+  }
+  50% {
+    border-color: #ff69b4;
+    box-shadow: 0 0 20px rgba(255, 20, 147, 0.8), inset 0 0 15px rgba(255, 20, 147, 0.2);
+  }
+}
+
+@keyframes backgroundGradient {
+  0% {
+    background: linear-gradient(135deg, #1a0033 0%, #330066 100%);
+  }
+  50% {
+    background: linear-gradient(135deg, #330066 0%, #550099 100%);
+  }
+  100% {
+    background: linear-gradient(135deg, #1a0033 0%, #330066 100%);
+  }
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ff1493;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff69b4;
+}

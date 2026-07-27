@@ -1,0 +1,257 @@
+.character-creator-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #1a0033 0%, #330066 100%);
+}
+
+.creator-content {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.creator-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #ff1493;
+  margin-bottom: 40px;
+  animation: neonGlow 2s ease-in-out infinite;
+  letter-spacing: 2px;
+}
+
+.creator-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.preview-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-preview {
+  width: 200px;
+  height: 300px;
+  background: rgba(255, 20, 147, 0.1);
+  border: 3px solid #ff1493;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.3);
+}
+
+.avatar-body {
+  width: 120px;
+  height: 200px;
+  background: #FDBCB4;
+  border-radius: 50% 50% 30% 30%;
+  position: relative;
+  border: 3px solid #4DA6FF;
+  overflow: hidden;
+}
+
+.avatar-hair {
+  width: 130px;
+  height: 70px;
+  background: #FFD700;
+  border-radius: 50% 50% 0 0;
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.avatar-eyes {
+  position: absolute;
+  top: 70px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+}
+
+.eye {
+  width: 15px;
+  height: 20px;
+  background: #4DA6FF;
+  border-radius: 50%;
+}
+
+.preview-info {
+  text-align: center;
+}
+
+.preview-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff1493;
+  margin-bottom: 5px;
+}
+
+.preview-stats {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.customization-section {
+  background: rgba(15, 15, 25, 0.8);
+  border: 2px solid #ff1493;
+  border-radius: 15px;
+  padding: 30px;
+  animation: borderGlow 3s ease-in-out infinite;
+}
+
+.step-content h2 {
+  font-size: 1.5rem;
+  color: #ff1493;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.name-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 2px solid #ff1493;
+  border-radius: 50px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.name-input:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 15px rgba(255, 20, 147, 0.5);
+}
+
+.step-description {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.option-btn {
+  padding: 15px;
+  border: 2px solid #666;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.color-preview {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.emoji {
+  font-size: 1.5rem;
+}
+
+.option-btn:hover {
+  border-color: #ff1493;
+  box-shadow: 0 0 10px rgba(255, 20, 147, 0.3);
+}
+
+.option-btn.active {
+  border-color: #ff1493;
+  background: rgba(255, 20, 147, 0.2);
+  box-shadow: 0 0 15px rgba(255, 20, 147, 0.5);
+}
+
+.step-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.btn-prev,
+.btn-next {
+  padding: 12px 24px;
+  border: 2px solid #ff1493;
+  background: transparent;
+  color: #ff1493;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.btn-prev:hover:not(:disabled),
+.btn-next:hover:not(:disabled) {
+  background: rgba(255, 20, 147, 0.1);
+  box-shadow: 0 0 15px rgba(255, 20, 147, 0.5);
+}
+
+.btn-prev:disabled,
+.btn-next:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-create {
+  background: linear-gradient(135deg, #ff1493 0%, #ff69b4 100%);
+  color: #0a0a0a;
+  border: none;
+}
+
+.btn-create:hover {
+  box-shadow: 0 0 20px rgba(255, 20, 147, 0.8) !important;
+}
+
+.step-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #666;
+  transition: all 0.3s ease;
+}
+
+.dot.active {
+  background: #ff1493;
+  width: 25px;
+  border-radius: 50px;
+  box-shadow: 0 0 10px rgba(255, 20, 147, 0.6);
+}
+
+@media (max-width: 768px) {
+  .creator-main {
+    grid-template-columns: 1fr;
+  }
+  
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+}
